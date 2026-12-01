@@ -1,7 +1,7 @@
 /* Formula-sheet path: the 64 Midterm 2 questions grouped and ordered like formula sheet 2 (lectures 5–9). */
 window.SHEET_PATH = [
   {
-    key: '5.2–5.7', pdfPage: 2, title: 'עומסים אקטיביים: דיודה, מקור זרם, triode ומהפך',
+    key: '5.2–5.7', pdfPage: 3, title: 'עומסים אקטיביים: דיודה, מקור זרם, triode ומהפך',
     formulas: [
       '\\[R_{diode}=\\frac{1}{g_m}\\parallel r_o\\approx\\frac{1}{g_m}\\qquad A_v=-\\frac{g_{m1}}{g_{m2}}=-\\sqrt{\\frac{\\mu_n(W/L)_1}{\\mu_p(W/L)_2}}\\]',
       '\\[A_v=-g_{m1}(r_{o1}\\parallel r_{o2})=-\\frac{A_1A_2}{A_1+A_2}\\qquad A_{dd}=\\Big(g_{m2}+\\frac{1}{r_{o2}}\\Big)(r_{o1}\\parallel r_{o2})\\]'
@@ -16,7 +16,7 @@ window.SHEET_PATH = [
     ids: [1, 2, 15, 16, 17, 24]
   },
   {
-    key: '5.8–5.10', pdfPage: 4, title: 'Degeneration והטרנזיסטור כשנאי התנגדות',
+    key: '5.8–5.10', pdfPage: 5, title: 'Degeneration והטרנזיסטור כשנאי התנגדות',
     formulas: [
       '\\[G_m=\\frac{g_m}{1+g_mR_S}\\qquad A_v=-\\frac{g_mR_D}{1+g_mR_S}=-\\frac{R_D}{R_S+1/g_m}\\]',
       '\\[R_{drain}=r_o+\\big[1+(g_m+g_{mb})r_o\\big]R_S\\qquad R_{source}=\\frac{r_o+R_D}{1+(g_m+g_{mb})r_o}\\]'
@@ -30,7 +30,7 @@ window.SHEET_PATH = [
     ids: [3, 18, 19, 23]
   },
   {
-    key: '5.11', pdfPage: 5, title: 'Cascode',
+    key: '5.11', pdfPage: 6, title: 'Cascode',
     formulas: [
       '\\[R_{out}\\approx g_{m2}r_{o2}r_{o1}\\qquad |A_v|\\approx(g_mr_o)^2\\qquad \\text{swing}=V_{DD}-4V_{OV}\\]',
       '\\[C_{in}\\approx C_{GS1}+(1+g_{m1}/g_{m2})C_{GD1}\\approx C_{GS1}+2C_{GD1}\\]'
@@ -43,7 +43,7 @@ window.SHEET_PATH = [
     ids: [20, 54]
   },
   {
-    key: '5.12', pdfPage: 5, title: 'שלבים ב-PMOS: CS, CG ו-source follower',
+    key: '5.12', pdfPage: 7, title: 'שלבים ב-PMOS: CS, CG ו-source follower',
     formulas: [
       '\\[\\text{CS: }A_v=-g_mR_D,\\ V_{out}=I_DR_D\\qquad \\text{CG: }A_v=+\\frac{R_D}{R_S+1/g_m}\\]',
       '\\[\\text{SF: }V_{out}=V_{in}+|V_{GS}|,\\ \\ A_v=\\frac{g_mR_S}{1+g_mR_S}\\ (=1\\text{ עם מקור זרם})\\]'
@@ -57,7 +57,7 @@ window.SHEET_PATH = [
     ids: [4, 25, 26, 55, 5, 27, 56]
   },
   {
-    key: '5.13', pdfPage: 6, title: 'Headroom והגבר מקסימלי',
+    key: '5.13', pdfPage: 8, title: 'Headroom והגבר מקסימלי',
     formulas: [
       '\\[\\text{נגד: }|A_v|=\\frac{2V_{RD}}{V_{OV}}\\qquad \\text{דיודה: }|A_v|=\\frac{|V_{OV2}|}{V_{OV1}}\\]'
     ],
@@ -69,7 +69,7 @@ window.SHEET_PATH = [
     ids: [22, 21, 53]
   },
   {
-    key: '6.1–6.2', pdfPage: 7, title: 'Latch, flip-flop, setup ו-hold',
+    key: '6.1–6.2', pdfPage: 9, title: 'Latch, flip-flop, setup ו-hold',
     formulas: [
       '\\[q^+=\\overline{CLK}\\cdot D+CLK\\cdot q\\qquad D\\ \\text{יציב ב-}\\ [-t_{su},\\,+t_h]\\]'
     ],
@@ -82,7 +82,7 @@ window.SHEET_PATH = [
     ids: [6, 29, 28, 30]
   },
   {
-    key: '6.3', pdfPage: 8, title: 'Max delay, min delay ו-clock skew',
+    key: '6.3', pdfPage: 10, title: 'Max delay, min delay ו-clock skew',
     formulas: [
       '\\[T_{clk,min}=T_{VD1}+T_{D1}+T_{su2}+(T_{\\Delta1}-T_{\\Delta2})\\]',
       '\\[T_{VD1}+T_{D1,min}>T_{H2}+(T_{\\Delta2}-T_{\\Delta1})\\]'
@@ -95,7 +95,7 @@ window.SHEET_PATH = [
     ids: [7, 31, 57]
   },
   {
-    key: '6.5–6.6', pdfPage: 9, title: 'Steering logic: tri-state, charge sharing ו-contention',
+    key: '6.5–6.6', pdfPage: 11, title: 'Steering logic: tri-state, charge sharing ו-contention',
     formulas: [
       '\\[N_{series}=\\frac{N_1N_2}{N_1+N_2}\\qquad V_{spike}=V_{CC}\\frac{C_2}{C_1+C_2}\\qquad V_A=V_{DD}\\frac{R}{R+R_{sus}}\\]'
     ],
@@ -107,7 +107,7 @@ window.SHEET_PATH = [
     ids: [32, 33, 58]
   },
   {
-    key: '7.1–7.3', pdfPage: 10, title: 'התנגדות, קיבול ו-coupling של חוט',
+    key: '7.1–7.3', pdfPage: 12, title: 'התנגדות, קיבול ו-coupling של חוט',
     formulas: [
       '\\[R=R_\\square\\frac{L}{W}\\qquad C\\approx C_AA+C_PP,\\ P=2(L+W)\\qquad C_{eff}=C_c\\Big(1-\\frac{dV_B/dt}{dV_A/dt}\\Big)\\]'
     ],
@@ -119,7 +119,7 @@ window.SHEET_PATH = [
     ids: [8, 34, 35]
   },
   {
-    key: '7.4–7.6', pdfPage: 11, title: 'מודלים של חוט, Elmore ו-repeaters',
+    key: '7.4–7.6', pdfPage: 13, title: 'מודלים של חוט, Elmore ו-repeaters',
     formulas: [
       '\\[\\tau_E=\\sum_iR_iC_{down,i}\\qquad t_{50}\\approx0.69\\tau_E\\qquad t_{50}^{dist}\\approx0.38\\,rcL^2\\]'
     ],
@@ -131,7 +131,7 @@ window.SHEET_PATH = [
     ids: [36, 39, 59, 60]
   },
   {
-    key: '7.7–7.8', pdfPage: 11, title: 'אינדוקטנס, קווי תמסורת ו-skin effect',
+    key: '7.7–7.8', pdfPage: 14, title: 'אינדוקטנס, קווי תמסורת ו-skin effect',
     formulas: [
       '\\[L_{loop}=L_{11}+L_{22}-2M\\qquad Z_0\\approx\\sqrt{l/c}\\qquad t_f=L\\sqrt{lc}\\qquad \\delta=\\frac{1}{\\sqrt{\\pi f\\mu\\sigma}}\\]'
     ],
@@ -143,7 +143,7 @@ window.SHEET_PATH = [
     ids: [9, 37, 38]
   },
   {
-    key: '8.1–8.2', pdfPage: 12, title: 'תהליך הייצור ו-design rules',
+    key: '8.1–8.2', pdfPage: 14, title: 'תהליך הייצור ו-design rules',
     formulas: [],
     points: [
       'n-well, active, poly, n+/p+, contacts, metal.',
@@ -153,7 +153,7 @@ window.SHEET_PATH = [
     ids: [11, 12]
   },
   {
-    key: '8.3', pdfPage: 13, title: 'קריאת layout',
+    key: '8.3', pdfPage: 15, title: 'קריאת layout',
     formulas: [
       '\\[C_{out}=C_{diff}WX+C_{jsw}(2W+2X)\\]'
     ],
@@ -166,7 +166,7 @@ window.SHEET_PATH = [
     ids: [10, 40, 41, 61, 62, 44]
   },
   {
-    key: '8.5–8.6', pdfPage: 14, title: 'Dennard ו-OPC',
+    key: '8.5–8.6', pdfPage: 16, title: 'Dennard ו-OPC',
     formulas: [
       '\\[\\tau\\to\\frac1\\kappa\\qquad P_{dev}\\to\\frac{1}{\\kappa^2}\\qquad \\frac{N}{A}\\to\\kappa^2\\qquad \\frac{P}{A}=\\text{const}\\]'
     ],
@@ -177,7 +177,7 @@ window.SHEET_PATH = [
     ids: [42, 43]
   },
   {
-    key: '9.1–9.3', pdfPage: 15, title: 'מראת הזרם הבסיסית',
+    key: '9.1–9.3', pdfPage: 17, title: 'מראת הזרם הבסיסית',
     formulas: [
       '\\[I_{out}=\\frac{(W/L)_2}{(W/L)_1}I_{REF}\\qquad R_{in}\\approx\\frac{1}{g_{m1}},\\ \\ \\frac{i_{out}}{i_{in}}=\\frac{(W/L)_2}{(W/L)_1},\\ \\ R_{out}=r_{o2}\\]'
     ],
@@ -190,7 +190,7 @@ window.SHEET_PATH = [
     ids: [45, 13, 14, 46, 52, 64]
   },
   {
-    key: '9.4–9.6', pdfPage: 16, title: 'דיוק, מראת cascode ו-low-voltage cascode',
+    key: '9.4–9.6', pdfPage: 18, title: 'דיוק, מראת cascode ו-low-voltage cascode',
     formulas: [
       '\\[\\frac{I_{D2}}{I_{D1}}=\\frac{1+\\lambda V_{DS2}}{1+\\lambda V_{DS1}}\\qquad V_{min}^{casc}=2V_{OV}+V_{TH}\\qquad V_{min}^{LV}=2V_{OV}\\]',
       '\\[V_{GS0}+V_{OV1}\\le V_b\\le V_{GS1}+V_{TH0}\\]'
@@ -203,7 +203,7 @@ window.SHEET_PATH = [
     ids: [47, 48, 51, 63]
   },
   {
-    key: '9.7', pdfPage: 17, title: 'Biasing של שלבי הגברה',
+    key: '9.7', pdfPage: 19, title: 'Biasing של שלבי הגברה',
     formulas: [
       '\\[I_BR_B=I_{D1}R_S\\qquad A_v=-g_{m1}(r_{o1}\\parallel r_{o2}\\parallel R_G)\\]'
     ],
