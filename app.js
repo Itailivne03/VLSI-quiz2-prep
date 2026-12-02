@@ -7,7 +7,7 @@ function figsHtml(sec){return (sec.figs||[]).map(f=>`<figure class="path-fig"><i
 'use strict';
 const E=window.RecallEngine,Q=window.QUESTIONS,P=window.SHEET_PATH||[];
 const sheetSection=id=>P.findIndex(sec=>sec.ids.includes(Number(id)));
-let shuffleOn=(()=>{try{return localStorage.getItem('vlsi2-shuffle')==='1';}catch{return false;}})(),bankVisit=0;const orders={};
+let shuffleOn=(()=>{try{return localStorage.getItem('vlsi2-shuffle')!=='0';}catch{return true;}})(),bankVisit=0;const orders={};
 function orderKey(q,mode){if(mode==='learn'){const s=state.session||{};return `L:${q.id}:${s.index}:${(s.queue||[]).length}`;}if(mode==='exam'){const x=state.exam||{};return `E:${q.id}:${x.startedAt||''}`;}return `B:${q.id}:${bankVisit}`;}
 function orderFor(q,mode){const k=orderKey(q,mode);if(!orders[k]){const o=[...q.options];if(o.length>1){do{for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]];}}while(o.every((l,i)=>l===q.options[i]));}orders[k]=o;}return orders[k];}
 const useShuffle=q=>shuffleOn&&q.stemImage&&q.optionImages;
