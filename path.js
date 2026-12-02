@@ -385,7 +385,7 @@ window.SHEET_PATH = [
     "name": "Contention בכתיבה ל-JAM latch",
     "circuit": "ה-latch מחזיק \"1\" בצומת, וה-pull-up של מהפך המשוב (sustainer, ‏\\(R_{sus}\\)) מחזיק אותו למעלה. כדי לכתוב \"0\", הדוחף וה-TG שבדרך (יחד \\(R\\)) מושכים את הצומת למטה. המתח נקבע במחלק ביניהם, וצריך לרדת מתחת לסף המיתוג \\(V_{sw}\\) של המהפך הקדמי.",
     "formulas": [
-     "\\[V_A=V_{DD}\\frac{R}{R+R_{sus}}<V_{sw}\\ \\Longrightarrow\\ R<R_{sus}\\frac{V_{sw}}{V_{DD}-V_{sw}}\\]"
+     "\\[V_A=V_{DD}\\frac{R}{R+R_{sus}}\\lt V_{sw}\\ \\Longrightarrow\\ R\\lt R_{sus}\\frac{V_{sw}}{V_{DD}-V_{sw}}\\]"
     ],
     "fig": "assets/figs/m2_jam.png",
     "cond": "שני הנתיבים מתנהגים כנגדים ליניאריים (קירוב), ובודקים בכל פינות התהליך. אחרי שהצומת חוצה את \\(V_{sw}\\) ה-latch מתהפך מעצמו."
@@ -513,7 +513,7 @@ window.SHEET_PATH = [
     "formulas": [
      "\\[\\delta=\\frac{1}{\\sqrt{\\pi f\\mu\\sigma}}\\propto\\frac{1}{\\sqrt f}\\ \\Longrightarrow\\ f=f_0\\Big(\\frac{\\delta_0}{\\delta}\\Big)^2\\]"
     ],
-    "cond": "ההתנגדות עולה רק כש-\\(\\delta<H/2\\). בשאלות \"מאיזה תדר זה משפיע\" מציבים \\(\\delta=H/2\\)."
+    "cond": "ההתנגדות עולה רק כש-\\(\\delta\\lt H/2\\). בשאלות \"מאיזה תדר זה משפיע\" מציבים \\(\\delta=H/2\\)."
    }
   ],
   "ids": [
