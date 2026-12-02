@@ -46,7 +46,7 @@ window.SHEET_PATH = [
     key: '5.12', pdfPage: 7, title: 'שלבים ב-PMOS: CS, CG ו-source follower',
     formulas: [
       '\\[\\text{CS: }A_v=-g_mR_D,\\ V_{out}=I_DR_D\\qquad \\text{CG: }A_v=+\\frac{R_D}{R_S+1/g_m}\\]',
-      '\\[\\text{SF: }V_{out}=V_{in}+|V_{GS}|,\\ \\ A_v=\\frac{g_mR_S}{1+g_mR_S}\\ (=1\\text{ עם מקור זרם})\\]'
+      '\\[\\text{SF: }V_{out}=V_{in}+|V_{GS}|,\\ \\ A_v=\\frac{g_mR_S}{1+g_mR_S}\\qquad (A_v=1\\text{ for }R_S\\to\\infty)\\]'
     ],
     points: [
       'אותו מודל אות קטן כמו NMOS; ה-DC נמדד מ-\\(V_{DD}\\) והעומס תלוי לאדמה.',
@@ -59,7 +59,7 @@ window.SHEET_PATH = [
   {
     key: '5.13', pdfPage: 8, title: 'Headroom והגבר מקסימלי',
     formulas: [
-      '\\[\\text{נגד: }|A_v|=\\frac{2V_{RD}}{V_{OV}}\\qquad \\text{דיודה: }|A_v|=\\frac{|V_{OV2}|}{V_{OV1}}\\]'
+      '\\[\\text{resistor: }|A_v|=\\frac{2V_{RD}}{V_{OV}}\\qquad \\text{diode: }|A_v|=\\frac{|V_{OV2}|}{V_{OV1}}\\]'
     ],
     points: [
       'יציאה מקסימלית: דיודה \\(V_{DD}-|V_{TH2}|\\), מקור זרם \\(V_{DD}-|V_{OV2}|\\), triode \\(V_{DD}\\).',
@@ -71,7 +71,7 @@ window.SHEET_PATH = [
   {
     key: '6.1–6.2', pdfPage: 9, title: 'Latch, flip-flop, setup ו-hold',
     formulas: [
-      '\\[q^+=\\overline{CLK}\\cdot D+CLK\\cdot q\\qquad D\\ \\text{יציב ב-}\\ [-t_{su},\\,+t_h]\\]'
+      '\\[q^+=\\overline{CLK}\\cdot D+CLK\\cdot q\\qquad D\\ \\text{stable on}\\ [-t_{su},\\,+t_h]\\]'
     ],
     points: [
       'צומת דינמי: ב-hold אף אחד לא דוחף אותו; דליפה משנה אותו.',
