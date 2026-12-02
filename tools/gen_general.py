@@ -42,8 +42,14 @@ G = [
   it(r'follower (יציאה ב-source)', r'\[A_v=\frac{g_m\,R}{1+(g_m+g_{mb})R}\]', r'\(R\) = כל מה שמחובר ל-source, במקביל (כולל \(r_o\)). עם מקור זרם אידיאלי ובלי body effect: 1.'),
   it(r'CG (כניסה ב-source)', r'\[i=\frac{v_{in}}{R_{sig}+R_{S,in}}\qquad v_{out}=i\cdot R_{out}\]', r'ההגבר חיובי. עם \(\lambda=0\): \(R_{S,in}=\frac{1}{g_m+g_{mb}}\).'),
   it(r'מחלק בכניסה ונגדים במקביל', r'\[\begin{gathered}v_{in}=v_{sig}\frac{R_{in}}{R_{in}+R_{sig}}\\R_1\parallel R_2=\frac{R_1R_2}{R_1+R_2}\end{gathered}\]'),
-  it(r'משפט מילר', r'\[\begin{gathered}Z_1=\frac{Z}{1-A}\qquad Z_2=\frac{Z}{1-1/A}\\C_{in}=C_{GS}+(1+|A|)\,C_{GD}\end{gathered}\]', r'\(A\) הוא ההגבר בין שני הצמתים שהקבל מחבר, כשהקבל במקומו.'),
   it(r'ripple מהספק', r'\[v_{out}=A_{dd}\cdot v_{dd}\]', r'מחשבים כמו כל הגבר: שמים ripple \(v_{dd}\) על \(V_{DD}\), שאר המקורות קבועים, וכותבים KCL ביציאה. טרנזיסטור שה-source שלו על הספק והשער קבוע רואה \(v_{sg}=v_{dd}\).'),
+ ]),
+ dict(id='miller', title='משפט מילר: קבל בין שני צמתים', items=[
+  it(r'הכלל הכללי (כל אימפדנס צף)', r'\[Z_1=\frac{Z}{1-A}\qquad Z_2=\frac{Z}{1-1/A}\qquad A=\frac{V_2}{V_1}\]', r'אימפדנס \(Z\) מחובר בין צומת 1 לצומת 2. מחליפים אותו ב-\(Z_1\) מצומת 1 לאדמה וב-\(Z_2\) מצומת 2 לאדמה. \(A\) הוא ההגבר מצומת 1 לצומת 2, כשהקבל במקומו.'),
+  it(r'עבור קבל \(C\), עם הגבר הופך \(A=-|A|\)', r'\[C_1=(1-A)\,C=(1+|A|)\,C\qquad C_2=\Big(1-\frac1A\Big)C\approx C\]', r'\(C_1\) הוא מה שהקבל "תורם" בצומת 1 (הכניסה). הוא גדל עם ההגבר שעל פני הקבל.'),
+  it(r'קיבול הכניסה של טרנזיסטור', r'\[C_{in}=C_{GS}+(1+|A_{GD}|)\,C_{GD}\qquad A_{GD}=\frac{v_d}{v_g}\]', r'\(A_{GD}\) הוא ההגבר מהשער ל-drain של <b>אותו</b> טרנזיסטור, לא בהכרח ההגבר של כל המגבר. ב-CS רגיל \(A_{GD}=A_v\).'),
+  it(r'איך מוצאים את \(A_{GD}\)', r'\[A_{GD}=-g_m\,\big(R_{\text{at drain}}\parallel r_o\big)\]', r'\(R_{\text{at drain}}\) = כל מה שרואים בצומת ה-drain (לבני הבניין למעלה). למשל אם ה-drain רואה source של טרנזיסטור אחר: \(R\approx\frac{1}{g_m+g_{mb}}\), כש-\(R_D\ll r_o\) של אותו טרנזיסטור.'),
+  it(r'צימוד בין חוטים הוא אותו מילר', r'\[C_{eff}=C_c\Big(1-\frac{dV_B/dt}{dV_A/dt}\Big)\]', r'השכן B הוא "הצומת השני": סטטי \(C_c\), עם A ‏0, נגד A ‏\(2C_c\).'),
  ]),
  dict(id='caps', title='קיבולים ומהירות', items=[
   it(r'קיבולי השער', r'\[\begin{gathered}\text{sat: }C_{GS}=\tfrac23WLC_{ox}+WC_{ov},\ \ C_{GD}=WC_{ov}\\\text{triode: }C_{GS}=C_{GD}=\tfrac12WLC_{ox}+WC_{ov}\end{gathered}\]'),
@@ -102,10 +108,10 @@ def _fixlt(o):
 G = _fixlt(G)
 # which groups open by default for each formula-sheet section
 OPEN = {
- '5.2–5.7': ['looking', 'gain'], '5.8–5.10': ['looking', 'gain'], '5.11': ['looking', 'gain'],
+ '5.2–5.7': ['looking', 'gain'], '5.8–5.10': ['looking', 'gain'], '5.11': ['miller', 'looking', 'gain'],
  '5.12': ['looking', 'gain'], '5.13': ['headroom'],
  '6.1–6.2': ['timing'], '6.3': ['timing'], '6.5–6.6': ['steering'],
- '7.1–7.3': ['wires'], '7.4–7.6': ['wires'], '7.7–7.8': ['wires'],
+ '7.1–7.3': ['wires', 'miller'], '7.4–7.6': ['wires'], '7.7–7.8': ['wires'],
  '8.1–8.2': ['process'], '8.3': ['process'], '8.5–8.6': ['process'],
  '9.1–9.3': ['mirror'], '9.4–9.6': ['mirror'], '9.7': ['mirror', 'gain'],
 }
