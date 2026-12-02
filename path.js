@@ -1,7 +1,7 @@
 /* Formula-sheet path: the 64 Midterm 2 questions grouped and ordered like formula sheet 2 (lectures 5–9). */
 window.SHEET_PATH = [
   {
-    key: '5.2–5.7', pdfPage: 3, title: 'עומסים אקטיביים: דיודה, מקור זרם, triode ומהפך',
+    key: '5.2–5.7', pdfPage: 4, title: 'עומסים אקטיביים: דיודה, מקור זרם, triode ומהפך',
     formulas: [
       '\\[R_{diode}=\\frac{1}{g_m}\\parallel r_o\\approx\\frac{1}{g_m}\\qquad A_v=-\\frac{g_{m1}}{g_{m2}}=-\\sqrt{\\frac{\\mu_n(W/L)_1}{\\mu_p(W/L)_2}}\\]',
       '\\[A_v=-g_{m1}(r_{o1}\\parallel r_{o2})=-\\frac{A_1A_2}{A_1+A_2}\\qquad A_{dd}=\\Big(g_{m2}+\\frac{1}{r_{o2}}\\Big)(r_{o1}\\parallel r_{o2})\\]'
@@ -16,7 +16,7 @@ window.SHEET_PATH = [
     ids: [1, 2, 15, 16, 17, 24]
   },
   {
-    key: '5.8–5.10', pdfPage: 5, title: 'Degeneration והטרנזיסטור כשנאי התנגדות',
+    key: '5.8–5.10', pdfPage: 6, title: 'Degeneration והטרנזיסטור כשנאי התנגדות',
     formulas: [
       '\\[G_m=\\frac{g_m}{1+g_mR_S}\\qquad A_v=-\\frac{g_mR_D}{1+g_mR_S}=-\\frac{R_D}{R_S+1/g_m}\\]',
       '\\[R_{drain}=r_o+\\big[1+(g_m+g_{mb})r_o\\big]R_S\\qquad R_{source}=\\frac{r_o+R_D}{1+(g_m+g_{mb})r_o}\\]'
@@ -30,7 +30,7 @@ window.SHEET_PATH = [
     ids: [3, 18, 19, 23]
   },
   {
-    key: '5.11', pdfPage: 6, title: 'Cascode',
+    key: '5.11', pdfPage: 7, title: 'Cascode',
     formulas: [
       '\\[R_{out}\\approx g_{m2}r_{o2}r_{o1}\\qquad |A_v|\\approx(g_mr_o)^2\\qquad \\text{swing}=V_{DD}-4V_{OV}\\]',
       '\\[C_{in}\\approx C_{GS1}+(1+g_{m1}/g_{m2})C_{GD1}\\approx C_{GS1}+2C_{GD1}\\]'
@@ -43,7 +43,7 @@ window.SHEET_PATH = [
     ids: [20, 54]
   },
   {
-    key: '5.12', pdfPage: 7, title: 'שלבים ב-PMOS: CS, CG ו-source follower',
+    key: '5.12', pdfPage: 8, title: 'שלבים ב-PMOS: CS, CG ו-source follower',
     formulas: [
       '\\[\\text{CS: }A_v=-g_mR_D,\\ V_{out}=I_DR_D\\qquad \\text{CG: }A_v=+\\frac{R_D}{R_S+1/g_m}\\]',
       '\\[\\text{SF: }V_{out}=V_{in}+|V_{GS}|,\\ \\ A_v=\\frac{g_mR_S}{1+g_mR_S}\\qquad (A_v=1\\text{ for }R_S\\to\\infty)\\]'
